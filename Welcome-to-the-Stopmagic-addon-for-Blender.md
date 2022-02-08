@@ -1,0 +1,1 @@
+This is the official wiki for the stopmagic addon for Blender
