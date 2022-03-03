@@ -1,6 +1,6 @@
 If you haven't installed the addon yet, download the latest version here
 
-[![](https://img.shields.io/badge/DOWNLOAD-2D8CFF?style=for-the-badge&logoColor=white)](https://github.com/aldrinsartfactory/stopmagic/releases)
+[![](https://img.shields.io/badge/DOWNLOAD-2D8CFF?style=for-the-badge&logoColor=white)](https://github.com/aldrinsartfactory/stopmagic/releases/latest)
 
 You need the **`stopmagic.zip`** file from the latest version to be able to get the latest features and bugfixes.
 
